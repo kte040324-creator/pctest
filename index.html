@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three.js Project</title>
+    <!-- PATCH: Re-enable the stylesheet -->
+    <link rel="stylesheet" href="/src/style.css">
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- The HUD markup is kept, but it will be unstyled -->
+    <div id="hud-overlay">
+        <div class="hud-panel top-center">
+            <div class="hud-item">
+                <span class="hud-label">KST</span>
+                <span id="hud-time" class="hud-value">--:--</span>
+            </div>
+        </div>
+
+        <div class="hud-panel left-panel">
+            <div class="hud-item">
+                <span class="hud-label">PERF</span>
+                <span id="hud-fps" class="hud-value">-- FPS</span>
+            </div>
+             <div class="hud-item sub-item">
+                <span class="hud-label">STABILITY</span>
+                <div class="hud-bar"><div id="hud-stability-bar" style="width: 100%;"></div></div>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">MEMORY</span>
+                <span id="hud-memory" class="hud-value">-- %</span>
+                <div class="hud-bar"><div id="hud-memory-bar" style="width: 0%;"></div></div>
+            </div>
+        </div>
+
+        <div class="hud-panel right-panel">
+            <div class="hud-item">
+                <span class="hud-label">BATTERY</span>
+                <span id="hud-battery-status" class="hud-value">-- %</span>
+                <div class="hud-bar"><div id="hud-battery-bar" style="width: 100%;"></div></div>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">NETWORK</span>
+                <span id="hud-network-status" class="hud-value">ONLINE</span>
+            </div>
+             <div class="hud-item sub-item">
+                <span class="hud-label">LATENCY</span>
+                <span id="hud-latency" class="hud-value">-- MS</span>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

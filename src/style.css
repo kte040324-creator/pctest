@@ -1,0 +1,15 @@
+/* CSS has been cleared as requested. */
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #000;
+  color: white;
+  font-family: monospace; /* Use a simple monospace font for now */
+}
+
+canvas {
+  display: block;
+}
+
+/* The complex HUD styling has been removed. */
+/* We can add new, simplified styles here. */
